@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="CC0-1.0"
+
+[[mods]]
+modId="torches_light_mobs_on_fire"
+version="${mod_version}"
+displayName="Torches Light Mobs On Fire"
+logoFile="icon.png"
+authors="JohnCornflakes"
+description='''Zombies and players holding a torch set whatever they hit on fire.'''
+
+[[dependencies.torches_light_mobs_on_fire]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.torches_light_mobs_on_fire]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
