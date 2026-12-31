@@ -1,0 +1,6 @@
+name: TorchesLightMobsOnFire
+version: '${mod_version}'
+main: johncornflakes.torcheslightmobsonfire.TorchesLightMobsOnFire
+api-version: '26.1'
+author: JohnCornflakes
+description: Zombies and players holding a torch set whatever they hit on fire.
